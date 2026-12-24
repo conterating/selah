@@ -1,0 +1,29 @@
+{
+  "translation": "bsb",
+  "name": "Berean Standard Bible",
+  "license": "public-domain",
+  "licenseVerified": "source copyright page states Public Domain",
+  "licenseUrl": "https://ebible.org/engbsb/copyright.htm",
+  "source": "https://ebible.org/Scriptures/engbsb_usfm.zip",
+  "sourceSha256": "6afa872ce853160e8ef3b7c8f7a18fcaf37ee1de97ec1dd1fab272275e860564",
+  "fetched": "2026-12-23",
+  "verses": 31102,
+  "emptyVerses": [
+    "MAT.17.21",
+    "MAT.18.11",
+    "MAT.23.14",
+    "MRK.7.16",
+    "MRK.9.44",
+    "MRK.9.46",
+    "MRK.11.26",
+    "MRK.15.28",
+    "LUK.17.36",
+    "LUK.23.17",
+    "JHN.5.4",
+    "ACT.8.37",
+    "ACT.15.34",
+    "ACT.24.7",
+    "ACT.28.29",
+    "ROM.16.24"
+  ]
+}

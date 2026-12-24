@@ -1,0 +1,18 @@
+{
+  "translation": "web",
+  "name": "World English Bible",
+  "license": "public-domain",
+  "licenseVerified": "source copyright page states Public Domain",
+  "licenseUrl": "https://ebible.org/eng-web/copyright.htm",
+  "source": "https://ebible.org/Scriptures/eng-web_usfm.zip",
+  "sourceSha256": "20e9aa0854e4a7f00153f6acdff2ca51bd9e939380736c01db3bf6bb9f0b3dcd",
+  "fetched": "2026-12-23",
+  "verses": 31103,
+  "emptyVerses": [
+    "LUK.17.36",
+    "ACT.8.37",
+    "ACT.15.34",
+    "ACT.24.7",
+    "ROM.16.25"
+  ]
+}

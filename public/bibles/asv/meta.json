@@ -1,0 +1,29 @@
+{
+  "translation": "asv",
+  "name": "American Standard Version (1901)",
+  "license": "public-domain",
+  "licenseVerified": "source copyright page states Public Domain",
+  "licenseUrl": "https://ebible.org/eng-asv/copyright.htm",
+  "source": "https://ebible.org/Scriptures/eng-asv_usfm.zip",
+  "sourceSha256": "61922caa2ecb1c052314dfcc2ec57e49fe95dc9e5564e92c17d4ac2ac2a10f63",
+  "fetched": "2026-12-23",
+  "verses": 31102,
+  "emptyVerses": [
+    "MAT.17.21",
+    "MAT.18.11",
+    "MAT.23.14",
+    "MRK.7.16",
+    "MRK.9.44",
+    "MRK.9.46",
+    "MRK.11.26",
+    "MRK.15.28",
+    "LUK.17.36",
+    "LUK.23.17",
+    "JHN.5.4",
+    "ACT.8.37",
+    "ACT.15.34",
+    "ACT.24.7",
+    "ACT.28.29",
+    "ROM.16.24"
+  ]
+}

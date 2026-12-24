@@ -1,0 +1,12 @@
+{
+  "translation": "kjv",
+  "name": "King James Version (1769 text)",
+  "license": "public-domain",
+  "licenseVerified": "source copyright page states Public Domain",
+  "licenseUrl": "https://ebible.org/eng-kjv2006/copyright.htm",
+  "source": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+  "sourceSha256": "78f16ccdd16a03866285e103a0bb147480efaab6466d345e6de26a6cf0486d92",
+  "fetched": "2026-12-23",
+  "verses": 31102,
+  "emptyVerses": []
+}
