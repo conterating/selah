@@ -1,6 +1,6 @@
 // OWNER: PWA agent. Served by Next at /manifest.webmanifest (linked automatically).
 import type { MetadataRoute } from "next";
-import { PWA_BACKGROUND, PWA_THEME_DARK } from "@/lib/pwa/meta";
+import { PWA_BACKGROUND, PWA_THEME_LIGHT } from "@/lib/pwa/meta";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
@@ -18,7 +18,7 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     orientation: "portrait",
     background_color: PWA_BACKGROUND,
-    theme_color: PWA_THEME_DARK,
+    theme_color: PWA_THEME_LIGHT,
     categories: ["books", "lifestyle", "education"],
     icons: [
       { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },

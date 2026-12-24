@@ -2,10 +2,10 @@
 import type { Metadata, Viewport } from "next";
 
 /** Dark canvas; equals manifest background_color and the icon/splash background. */
-export const PWA_BACKGROUND = "#16120f";
+export const PWA_BACKGROUND = "#ffffff";
 export const PWA_THEME_DARK = "#16120f";
 /** Light canvas (warm paper). Keep in step with the UI agent's light `canvas` token. */
-export const PWA_THEME_LIGHT = "#f3ecdf";
+export const PWA_THEME_LIGHT = "#ffffff";
 
 // iOS startup images (portrait). [css width, css height, dpr]. Mirrors SPLASH in
 // scripts/generate-icons.mjs, which writes public/icons/splash/splash-WxH.png.
@@ -51,7 +51,9 @@ export const pwaMetadata: Partial<Metadata> = {
   appleWebApp: {
     capable: true,
     title: "Selah",
-    statusBarStyle: "black-translucent",
+    // "default" = dark status-bar text on the white app ("black-translucent"
+    // draws white text, invisible on white).
+    statusBarStyle: "default",
     startupImage,
   },
   formatDetection: { telephone: false },
@@ -66,9 +68,8 @@ export const pwaViewport: Viewport = {
   // Content runs under the notch / home indicator; pad with env(safe-area-inset-*).
   viewportFit: "cover",
   // No maximumScale / userScalable: pinch-zoom stays available (accessibility).
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: PWA_THEME_DARK },
-    { media: "(prefers-color-scheme: light)", color: PWA_THEME_LIGHT },
-  ],
-  colorScheme: "dark light",
+  // The app defaults to light whatever the OS says; ThemeSync swaps this to
+  // the dark canvas at runtime when the user picks dark.
+  themeColor: PWA_THEME_LIGHT,
+  colorScheme: "light dark",
 };

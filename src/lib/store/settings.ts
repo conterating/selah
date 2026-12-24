@@ -23,7 +23,7 @@ export const FONT_SCALE_MAX = FONT_SCALES[FONT_SCALES.length - 1];
 
 export const DEFAULT_SETTINGS: Settings = {
   translation: DEFAULT_TRANSLATION,
-  colorScheme: "dark",
+  colorScheme: "light",
   fontScale: 1,
   themeFilter: null,
 };
@@ -37,7 +37,7 @@ function normalize(raw: unknown): Settings {
   return {
     translation: typeof r.translation === "string" && r.translation
       ? r.translation : DEFAULT_SETTINGS.translation,
-    colorScheme: r.colorScheme === "light" ? "light" : "dark",
+    colorScheme: r.colorScheme === "dark" ? "dark" : "light",
     fontScale,
     themeFilter: (THEMES as readonly unknown[]).includes(r.themeFilter)
       ? (r.themeFilter as Theme) : null,

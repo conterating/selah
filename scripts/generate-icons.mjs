@@ -27,10 +27,10 @@ const SPLASH_DIR = path.join(ICONS, "splash");
 
 // Palette. CANVAS must equal manifest background_color/theme_color
 // (src/app/manifest.ts) so the splash -> app transition is seamless.
-export const CANVAS = "#16120f";
-const CANVAS_LIFT = "#221b15"; // subtle radial lift behind the mark
-const INK = "#ece5d3"; // warm ivory arc
-const DOT = "#d4b47a"; // muted gold point of rest
+export const CANVAS = "#ffffff";
+const CANVAS_LIFT = "#ffffff"; // subtle radial lift behind the mark
+const INK = "#0d0d0d"; // black arc
+const DOT = "#a8782c"; // warm gold point of rest
 
 // Mark geometry in a 512 design space, centred on (256, 256) before scaling.
 // `weight` trades finesse for legibility at tiny sizes.

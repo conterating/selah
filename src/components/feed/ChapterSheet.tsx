@@ -45,8 +45,14 @@ export function ChapterSheet({
   useLayoutEffect(() => {
     if (!open || !chapter) return;
     trackDisplay(chapter);
+    // Scroll only the sheet's own body. scrollIntoView would also scroll the
+    // <dialog> and push the sheet header (title, close button) off screen.
     const first = bodyRef.current?.querySelector<HTMLElement>("[data-hl]");
-    first?.scrollIntoView({ block: "center", behavior: "instant" });
+    const scroller = first?.closest<HTMLElement>(".sheet-body");
+    if (first && scroller) {
+      const offset = first.getBoundingClientRect().top - scroller.getBoundingClientRect().top;
+      scroller.scrollTop += offset - (scroller.clientHeight - first.offsetHeight) / 2;
+    }
   }, [open, chapter]);
 
   const info = infoOf(translations, tid);

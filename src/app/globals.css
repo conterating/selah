@@ -80,18 +80,18 @@ html[data-theme="dark"] {
 }
 
 html[data-theme="light"] {
-  --canvas: #f3ecdf; /* parchment */
-  --surface: #faf6ee;
-  --surface-2: #efe7d8;
-  --ink: #2b2118; /* deep warm brown */
-  --ink-muted: #5f5143;
-  --line: rgb(43 33 24 / 0.13);
-  --accent: #774912; /* amber ink */
-  --accent-ink: #fbf5ea;
-  --backdrop: #e7ddcc;
-  --scrim: rgb(43 33 24 / 0.28);
-  --chip: rgb(250 246 238 / 0.5);
-  --grain-opacity: 0.08;
+  --canvas: #ffffff; /* plain white */
+  --surface: #ffffff;
+  --surface-2: #f4f4f3;
+  --ink: #0d0d0d; /* black text */
+  --ink-muted: #5c5c5c; /* 6.7:1 on white */
+  --line: rgb(0 0 0 / 0.1);
+  --accent: #7a5212; /* one warm note (6.9:1 on white): reference, liked/saved, focus */
+  --accent-ink: #ffffff;
+  --backdrop: #f2f2f1;
+  --scrim: rgb(0 0 0 / 0.22);
+  --chip: rgb(255 255 255 / 0.72);
+  --grain-opacity: 0;
   color-scheme: light;
 }
 
@@ -496,15 +496,10 @@ html[data-theme="light"] {
     --h-base: #110d0a; --h-deep: #19120c; --h-glow: #44301a; --h-at: 50% 104%; --h-size: 90% 50%;
   }
 
-  /* Light grounds: warm paper tints, the light source is near-white. */
-  html[data-theme="light"] .hour-0 { --h-base: #f2e8da; --h-deep: #e9dbc8; --h-glow: #fff9f0; }
-  html[data-theme="light"] .hour-1 { --h-base: #f3e6e0; --h-deep: #ecd9d2; --h-glow: #fff7f2; }
-  html[data-theme="light"] .hour-2 { --h-base: #f2e9d6; --h-deep: #e8dcc1; --h-glow: #fffaee; }
-  html[data-theme="light"] .hour-3 { --h-base: #f1e3d8; --h-deep: #e7d3c4; --h-glow: #fff8f1; }
-  html[data-theme="light"] .hour-4 { --h-base: #ebebdc; --h-deep: #dfe0cb; --h-glow: #fbfbf2; }
-  html[data-theme="light"] .hour-5 { --h-base: #f1e4e3; --h-deep: #e7d5d6; --h-glow: #fdf6f5; }
-  html[data-theme="light"] .hour-6 { --h-base: #efe7dc; --h-deep: #e4d9ca; --h-glow: #fbf7f1; }
-  html[data-theme="light"] .hour-7 { --h-base: #f3e7d5; --h-deep: #eadabf; --h-glow: #fff8ea; }
+  /* Light grounds: plain white on every card (user direction: white
+     background, black text). Only the dark theme varies per card. */
+  html[data-theme="light"] .card-bg { background: var(--canvas); }
+  html[data-theme="light"] .card-bg::after { display: none; }
 
   /* ---------- Chrome (fixed over the feed) ---------- */
   .feed-chrome {
@@ -681,9 +676,14 @@ html[data-theme="light"] {
     background: var(--surface);
     color: var(--ink);
     box-shadow: 0 -1px 0 var(--line), 0 -24px 60px -24px rgb(0 0 0 / 0.45);
+    /* Only .sheet-body scrolls; the dialog itself must never scroll. */
+    overflow: hidden;
     overscroll-behavior: contain;
     translate: 0 0;
     transition: translate 480ms var(--ease-spring);
+  }
+  html[data-theme="light"] .sheet {
+    box-shadow: 0 -1px 0 var(--line), 0 -18px 44px -24px rgb(0 0 0 / 0.16);
   }
   .sheet[open] {
     display: flex;

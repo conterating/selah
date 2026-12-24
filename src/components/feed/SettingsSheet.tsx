@@ -87,7 +87,7 @@ export function SettingsSheet({ open, onClose }: { open: boolean; onClose: () =>
             >
               Be still, and know that I am God.
             </blockquote>
-            <figcaption className="mt-2 font-serif text-sm italic text-accent">Psalms 46:10</figcaption>
+            <figcaption className="mt-2 font-serif text-sm italic text-accent">Psalm 46:10</figcaption>
           </figure>
         </div>
 

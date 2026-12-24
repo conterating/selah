@@ -158,7 +158,7 @@ When an update ships, it waits and shows a quiet "Update available" toast instea
 - Each card is an `<article>` with a `<blockquote>` and `<cite>`, so screen readers announce the reference and then the text.
 - Every action is a real button with a label and pressed state.
 - Font size is adjustable in Settings.
-- Light and dark themes both meet WCAG contrast.
+- White background with black text by default, with a warm dark theme in Settings; both meet WCAG contrast.
 - `prefers-reduced-motion` turns off animation.
 - On desktop: ↑/↓, j/k and Space move between cards, l likes, s saves.
 

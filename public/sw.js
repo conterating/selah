@@ -20,7 +20,7 @@
  *
  * Bump VERSION whenever this file's logic or SHELL_* lists change.
  */
-const VERSION = "1";
+const VERSION = "2";
 const DEV = new URL(self.location.href).searchParams.get("dev") === "1";
 
 const SHELL = `selah-shell-v${VERSION}`;
@@ -423,10 +423,10 @@ async function trim(name, max) {
 function offlinePage(hasShell) {
   const body = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#16120f"><title>Selah · Offline</title>
-<style>html,body{height:100%;margin:0;background:#16120f;color:#ece5d3;font:16px/1.5 system-ui,sans-serif}
+<meta name="theme-color" content="#ffffff"><title>Selah · Offline</title>
+<style>html,body{height:100%;margin:0;background:#ffffff;color:#0d0d0d;font:16px/1.5 system-ui,sans-serif}
 main{min-height:100%;display:grid;place-content:center;text-align:center;padding:24px}
-a{color:#d4b47a}</style></head><body><main><p>You're offline.</p>
+a{color:#7a5212}</style></head><body><main><p>You're offline.</p>
 ${hasShell ? '<p><a href="/">Return to the feed</a></p>' : "<p>Connect once to save Selah for offline reading.</p>"}
 </main></body></html>`;
   return new Response(body, {
